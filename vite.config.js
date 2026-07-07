@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
 export default defineConfig({
+  base: '/assignment-3/', // Aapki repo ka jo bhi exact naam hai wo yahan aayega
   plugins: [react()],
 })
